@@ -1,0 +1,109 @@
+body{
+    background:#dbeafe;
+    font-family:Arial, Helvetica, sans-serif;
+    margin:0;
+    padding:0;
+}
+
+.container{
+    width:550px;
+    margin:40px auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.25);
+}
+
+th{
+    background:#2563eb;
+    color:white;
+    font-size:28px;
+    padding:18px;
+}
+
+td{
+    padding:15px;
+    border-bottom:1px solid #dddddd;
+    font-size:17px;
+}
+
+input[type=text],
+input[type=email],
+input[type=password],
+input[type=tel],
+input[type=url],
+textarea{
+    width:95%;
+    padding:10px;
+    border:1px solid #999;
+    border-radius:6px;
+    background:#f8fafc;
+    font-size:15px;
+}
+
+textarea{
+    resize:none;
+}
+
+input[type=radio]{
+    margin-right:5px;
+}
+
+.button{
+    text-align:center;
+}
+
+input[type=submit]{
+    background:#16a34a;
+    color:white;
+    padding:12px 35px;
+    font-size:18px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+input[type=submit]:active{
+    background:#15803d;
+    transform:scale(0.97);
+}
+
+/* Success Page */
+
+.success{
+    width:500px;
+    margin:120px auto;
+    background:white;
+    padding:40px;
+    text-align:center;
+    border-radius:12px;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.25);
+}
+
+.success h1{
+    color:#16a34a;
+}
+
+.success p{
+    font-size:18px;
+}
+
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:6px;
+    padding:12px 25px;
+    font-size:17px;
+    cursor:pointer;
+}
+
+button:active{
+    background:#1d4ed8;
+    transform:scale(0.97);
+}
